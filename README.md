@@ -1,0 +1,1 @@
+Este projeto é uma calculadora web construída com HTML, CSS e JavaScript, projetada para ser funcional e esteticamente agradável. O código fornecido demonstra um enfoque na modularidade e na experiência do usuário, incorporando recursos como operações básicas e um modo científico oculto, ativado por um "easter egg
